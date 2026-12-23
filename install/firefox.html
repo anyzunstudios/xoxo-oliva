@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install xoxo-oliva for Firefox</title>
+  <meta name="description" content="Install the Mozilla-signed xoxo-oliva extension in desktop Firefox.">
+  <link rel="icon" type="image/png" href="../extension/icons/icon32.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      color: #172019;
+      background: #f2f5ee;
+    }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+    }
+    main {
+      box-sizing: border-box;
+      width: min(100% - 32px, 480px);
+      padding: clamp(24px, 5vw, 40px);
+      margin: 24px auto;
+      background: #fff;
+      border: 1px solid #dfe5d9;
+      border-radius: 24px;
+      text-align: center;
+    }
+    h1 { font-size: 2rem; margin: 16px 0 4px; }
+    p { line-height: 1.55; }
+    .version { color: #52634d; margin-top: 0; }
+    .install {
+      display: block;
+      padding: 14px 20px;
+      margin: 24px 0 16px;
+      border-radius: 12px;
+      background: #acf22c;
+      color: #152400;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .install:hover { background: #c4ff63; }
+    a { color: #386815; }
+    a:focus-visible { outline: 3px solid #668b3c; outline-offset: 4px; }
+    footer { border-top: 1px solid #dfe5d9; margin-top: 24px; padding-top: 20px; font-size: .875rem; }
+    @media (prefers-color-scheme: dark) {
+      :root { background: #151a16; color: #eef4e8; }
+      main { background: #202821; border-color: #3a4838; }
+      .version { color: #b6c4ac; }
+      a { color: #b7ee76; }
+      footer { border-color: #3a4838; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="../extension/icons/icon128.png" alt="" width="96" height="96">
+    <h1>xoxo-oliva</h1>
+    <p class="version">v0.3.5-alpha · Mozilla-signed</p>
+    <p>Ad and tracker protection for desktop Firefox.</p>
+    <a class="install" href="../dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi">Install in Firefox</a>
+    <p>When Firefox asks for permission, click <strong>Continue to Installation</strong> or <strong>Allow</strong>, then <strong>Add</strong>.</p>
+    <p>If Firefox saves the file, open <code>about:addons</code> and choose <strong>Install Add-on From File…</strong> from the gear menu.</p>
+    <p><a href="https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi">Download XPI manually</a> · <a href="https://github.com/anyzunstudios/xoxo-oliva">Source code</a></p>
+    <footer>Copyright © Julio J. Baena · <a href="https://www.aend-tech.com">AE&amp;D Technology</a></footer>
+  </main>
+</body>
+</html>

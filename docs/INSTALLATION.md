@@ -13,7 +13,7 @@ The CRX supplied in `dist` is an alternative locally packed CRX, signed with a d
 
 ## Firefox installation
 
-In desktop Firefox, click [**Install in Firefox**](https://anyzunstudios.github.io/xoxo-oliva/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi), allow the installation request, and confirm **Add**. The project’s GitHub Pages site serves the signed package with the `application/x-xpinstall` media type required for direct installation.
+In desktop Firefox, open the [**Install in Firefox**](https://anyzunstudios.github.io/xoxo-oliva/install/firefox.html) page and click its **Install in Firefox** button. Allow the installation request and confirm **Add**. Use a normal click on the installation button to initiate the browser’s installation prompt. The project’s GitHub Pages site serves the signed package with the `application/x-xpinstall` media type required for direct installation.
 
 For manual installation, [download the signed `.xpi`](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi), open `about:addons`, select **Extensions**, click the gear icon, choose **Install Add-on From File…**, and select the downloaded XPI. Confirm the installation. The signed release is installed permanently and remains available after browser restarts. Mozilla signature verification remains enabled. See [Mozilla’s self-distribution guide](https://extensionworkshop.com/documentation/publish/self-distribution/).
 
