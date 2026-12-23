@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>AE&D AdBlock local smoke test</title>
+<h1>Local smoke test</h1>
+<p>Serve via Python HTTP server, then open http://127.0.0.1:8765/.</p>
+<ins class="adsbygoogle" style="display:block;background:orange;padding:12px">Cosmetic test ad — should disappear with cosmetic filtering enabled.</ins>
+<p id="network">Network probe did not execute.</p>
+<script src="probe.js"></script>
+<p>The probe is a same-origin script. Add 127.0.0.1 to custom blocked domains to block it. Reload. Then allowlist 127.0.0.1 to restore it.</p>
+</html>

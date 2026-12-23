@@ -1,0 +1,3 @@
+b12ef397d3be31bb81b3baae3c60fbe0a3f76166ff622c98a96f4eb6fe4caa2c  xoxo-oliva_Chrome_v0.3.5-alpha.crx
+a1110f020006e1ca9a6a98259adc17de426d126fce67e87de58feeebec5d480d  xoxo-oliva_Chrome_v0.3.5-alpha.zip
+fa515b3079c75d2d686bf43af026e372f4fb1c9e95a114d3950512fffb2d5ccb  xoxo-oliva_Firefox_v0.3.5-alpha.xpi

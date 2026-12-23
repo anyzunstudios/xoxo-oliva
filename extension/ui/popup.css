@@ -1,0 +1,31 @@
+/* Popup-only layout; shared options and inspector styles remain unchanged. */
+html { width: 540px; min-width: 540px; }
+body.popup { width: 540px; max-width: none; background: #111610; }
+body.popup main { display: grid; gap: 12px; padding: 18px; max-width: none; }
+.popup .brand { margin: 0 0 2px; gap: 12px; }
+.popup .brand img { width: 48px; height: 48px; }
+.popup h1 { font-size: 25px; letter-spacing: -.8px; }
+.popup .version { font-size: 13px; }
+.popup .version-tag { font-size: 11px; border-radius: 20px; padding: 5px 10px; }
+.popup .protection { margin: 0; padding: 15px 16px; gap: 9px 14px; }
+.popup .protection strong { font-size: 25px; }
+.popup .site-row { grid-column: 1; min-width: 0; border-top: 0; padding-top: 0; }
+.popup .protection .wide { grid-column: 2; max-width: 210px; }
+.popup .protection .notice { margin: 0; }
+.popup .panel { margin: 0; padding: 14px 15px; }
+.popup h2 { font-size: 16px; margin-bottom: 10px; }
+.popup .numbers { gap: 8px; }
+.popup .activity .numbers { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.popup .stat { padding: 10px; border-radius: 10px; }
+.popup .stat strong { font-size: 24px; }
+.popup .stat span { font-size: 12px; line-height: 1.35; overflow-wrap: anywhere; }
+.popup .notice { font-size: 12px; line-height: 1.4; }
+.popup button { font-size: 13px; min-height: 38px; white-space: normal; }
+.popup .buttons { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+.popup .buttons button { min-width: 0; }
+.popup .navigation { margin: 0; }
+.popup details { border-top: 1px solid var(--border); padding-top: 8px; }
+.popup summary { font-size: 13px; }
+.popup .metric-list div { font-size: 12px; }
+.popup footer { padding: 0; font-size: 11px; }
+.popup .status { margin: 0; }

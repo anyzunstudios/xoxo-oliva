@@ -1,0 +1,79 @@
+{
+  "ads": {
+    "network_input": 56380,
+    "unsupported_network": 3606,
+    "cosmetic": 26222,
+    "unsupported_cosmetic": 701,
+    "compiled_rules": 4604,
+    "first_block_id": 575
+  },
+  "privacy": {
+    "network_input": 57045,
+    "unsupported_network": 51,
+    "unsupported_cosmetic": 53,
+    "compiled_rules": 9626,
+    "first_block_id": 853
+  },
+  "advanced": {
+    "unsupported_cosmetic": 2351,
+    "network_input": 3429,
+    "cosmetic": 488,
+    "unsupported_network": 256,
+    "compiled_rules": 722,
+    "first_block_id": 34
+  },
+  "sources": {
+    "easylist.txt": {
+      "sha256": "50dac1da6c992a2fec6f90002904990d011891b3ab3bd5a0befec114b3106770",
+      "header": [
+        "[Adblock Plus 2.0]",
+        "! Version: 202612221948",
+        "! Title: EasyList",
+        "! Last modified: 22 Dec 2026 19:48 UTC",
+        "! Expires: 4 days (update frequency)",
+        "! Commit: 64e80f64f5ee2ab59bb8b09778c2d9dcc5aa3621",
+        "! *** easylist:template_header.txt ***",
+        "! "
+      ]
+    },
+    "easylistspanish.txt": {
+      "sha256": "f5fbba1aa66b532d30c3235aca23f56f2612eb381aeb1fc0c88ac1ed7589e0bc",
+      "header": [
+        "[Adblock Plus 2.0]",
+        "! Checksum: 38nnRrYIMJn9/e1Avu9U4A",
+        "! Version: 202612221952",
+        "! Title: EasyList Spanish",
+        "! Last modified: 22 Dec 2026 19:52 UTC",
+        "! Expires: 1 days (update frequency)",
+        "! Homepage: https://easylist.to/",
+        "! Licence: https://easylist.to/pages/licence.html"
+      ]
+    },
+    "easyprivacy.txt": {
+      "sha256": "3ba32c5d6d89babcb3524394fc6f739ce8ef553743973863cc21eda6d8b7f11a",
+      "header": [
+        "[Adblock Plus 1.1]",
+        "! Version: 202612221952",
+        "! Title: EasyPrivacy",
+        "! Last modified: 22 Dec 2026 19:52 UTC",
+        "! Expires: 4 days (update frequency)",
+        "! Commit: 45dbe84ba16338b8a07e27200b091c26e2253e3e",
+        "! *** easylist:template_header.txt ***",
+        "! "
+      ]
+    },
+    "anti-circumvention.txt": {
+      "sha256": "d2ca6f6efe75d829fe3c9248195ea67d843bed44682fc76a95d408a3def9418d",
+      "header": [
+        "[Adblock Plus 3.1]",
+        "! Checksum: sCkhgciiXyUzcbVtfKZvCw",
+        "! Version: 202612222102",
+        "! Title: ABP filters",
+        "! Last modified: 22 Dec 2026 21:02 UTC",
+        "! Expires: 1 hours (update frequency)",
+        "! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv",
+        "!"
+      ]
+    }
+  }
+}

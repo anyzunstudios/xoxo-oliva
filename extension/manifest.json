@@ -1,0 +1,90 @@
+{
+  "manifest_version": 3,
+  "name": "xoxo-oliva",
+  "version": "0.3.5",
+  "version_name": "0.3.5-alpha",
+  "description": "__MSG_description__",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "storage",
+    "webRequest",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "src/worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "xoxo-oliva",
+    "default_popup": "ui/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "options_ui": {
+    "page": "ui/options.html",
+    "open_in_tab": true
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ads",
+        "enabled": true,
+        "path": "rules/ads.json"
+      },
+      {
+        "id": "trackers",
+        "enabled": true,
+        "path": "rules/trackers.json"
+      },
+      {
+        "id": "easylist",
+        "enabled": true,
+        "path": "rules/easylist.json"
+      },
+      {
+        "id": "easyprivacy",
+        "enabled": true,
+        "path": "rules/easyprivacy.json"
+      },
+      {
+        "id": "advanced",
+        "enabled": true,
+        "path": "rules/advanced.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "src/cosmetic-lists.js",
+        "src/cosmetic-advanced.js",
+        "src/content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "default_locale": "en_US",
+  "author": "Julio J. Baena",
+  "homepage_url": "https://www.aend-tech.com",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzACTQk+XY8I9OXHyVZsG2BDUKN9Q/atfNHvUzJ8vixbn4D7eXdRfG+diSiT4qZZRQcEYZSEN7pfreH/5QdOICa9Aq0K8Ta7NCymidePW6JHKTzMwLLaFiNa+kZyG0PIOPJFIWDZqi/Wd5HWdoJLXeDRtaOJ2J5bXlcWOVzYir86UUgCiNAgnI2HzR2CYw73viKrE0jogWE6cfdpC16WYnjPv9sIARsTtbgMgDP+qshtyXpjUDTSB1XYpVMWD793nT3BkENFtmaMsnIF4JBPPprbVBiAelsB6VaK9isyVQYc3ZjfEqkUOxxglsf8cMuo1FKbHx/VkRV6rGvSzgfqa/wIDAQAB"
+}
