@@ -3,7 +3,7 @@
 ## Compatibility
 
 - Google Chrome / Chromium 120 or later, Manifest V3. Tested on Chrome 159 on macOS.
-- Firefox 128 or later, Manifest V3, temporary installation. Tested on Firefox 162 on macOS.
+- Firefox 128 or later, Manifest V3, Mozilla-signed XPI for permanent installation. Tested on Firefox 162 on macOS.
 
 ## Chrome recommended installation
 
@@ -13,13 +13,13 @@ The CRX supplied in `dist` is an alternative locally packed CRX, signed with a d
 
 ## Firefox installation
 
-Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select the downloaded `.xpi` or `manifest.json` in an unpacked Firefox build. The add-on is unsigned, and a temporary Firefox add-on is removed on restart. A permanent public installation of an add-on on standard Firefox requires Mozilla signing. This repository does not claim Mozilla approval. See [Mozilla signing and distribution](https://extensionworkshop.com/documentation/publish/signing-and-distribution-overview/).
+Download the Mozilla-signed `.xpi` from the repository. Open `about:addons`, select **Extensions**, click the gear icon, choose **Install Add-on From File…**, and select the downloaded XPI. Confirm the installation. The signed release is installed permanently and remains available after browser restarts. Mozilla signature verification remains enabled. See [Mozilla installation instructions](https://support.mozilla.org/en-US/kb/find-and-install-add-ons-add-features-to-firefox).
 
 Firefox's request-match debug events depend on the browser preference `extensions.dnr.feedback`. This is optional and intended for diagnostics; the network filter remains active without it. Chrome debug match reporting is available for unpacked extensions. Cosmetic and YouTube diagnostic counters use the extension's local events.
 
 ## Updating
 
-Back up the existing source directory if you use the unpacked Chrome edition. Extract the new build to the original location if you want to retain the local extension identity and settings; use the extension management page to reload it. The Chrome manifest includes the public packaging key used by the 0.3.4 reference build to preserve its extension identity. Earlier builds with a different key or no key may have a different identity. Firefox temporary installations can be replaced by selecting the new XPI. Old settings are merged with current defaults, and imported filters and translations are separate local settings. Reload existing pages to renew the early YouTube script. A previously loaded early hook is restored by page reload, not by unregistering future injection alone.
+Back up the existing source directory if you use the unpacked Chrome edition. Extract the new build to the original location if you want to retain the local extension identity and settings; use the extension management page to reload it. The Chrome manifest includes the public packaging key used by the 0.3.4 reference build to preserve its extension identity. Earlier builds with a different key or no key may have a different identity. Firefox installations can be updated by installing a newer signed XPI. Old settings are merged with current defaults, and imported filters and translations are separate local settings. Reload existing pages to renew the early YouTube script. A previously loaded early hook is restored by page reload, not by unregistering future injection alone.
 
 If a site breaks, pause protection for that site and reload. The **Recover playback** action turns off the YouTube-specific metadata, skip, and seek interventions and reloads the current tab.
 

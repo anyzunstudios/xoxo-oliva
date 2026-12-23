@@ -22,7 +22,7 @@ def pack(source,target):
         assert z.testzip() is None
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,default=ROOT/'dist');args=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,default=ROOT/'build');args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
     run('build-filters.py')
     extension=ROOT/'extension';shutil.copy2(ROOT/'THIRD_PARTY_NOTICES.md',extension/'THIRD_PARTY_NOTICES.md');shutil.copy2(ROOT/'COPYRIGHT.md',extension/'COPYRIGHT.md')
@@ -30,8 +30,8 @@ def main():
     run('build-firefox.py')
     version=json.loads((extension/'manifest.json').read_text())['version_name']
     pack(extension,args.output/f'xoxo-oliva_Chrome_v{version}.zip')
-    pack(ROOT/'extension-firefox',args.output/f'xoxo-oliva_Firefox_v{version}.xpi')
-    files=sorted(p for p in args.output.iterdir() if p.suffix in ('.zip','.xpi','.crx') and f'_v{version}.' in p.name)
+    pack(ROOT/'extension-firefox',args.output/f'xoxo-oliva_Firefox_v{version}_unsigned.xpi')
+    files=sorted(p for p in args.output.iterdir() if p.suffix in ('.zip','.xpi','.crx') and (f'_v{version}.' in p.name or p.name.endswith(f'_v{version}_unsigned.xpi')))
     (args.output/'SHA256SUMS.txt').write_text(''.join(f'{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n' for p in files))
     print('Packages:',*[str(p) for p in files],sep='\n')
 

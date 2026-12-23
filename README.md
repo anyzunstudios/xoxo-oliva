@@ -12,11 +12,11 @@
 |---|---|---|
 | Chrome / Chromium | [Download ZIP](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Chrome_v0.3.5-alpha.zip) | Extract and load unpacked |
 | Chrome / Chromium (Linux or managed deployment) | [Download CRX](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Chrome_v0.3.5-alpha.crx) | Locally packed CRX; browser policy applies |
-| Firefox | [Download XPI](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi) | Load as a temporary add-on (unsigned) |
+| Firefox | [Download XPI](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi) | Install permanently from a signed XPI |
 
 [SHA-256 checksums](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/SHA256SUMS.txt) · [Installation guide](docs/INSTALLATION.md) · [Translation template](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/translations/template.json)
 
-The Chrome ZIP is the recommended manual installation format. Firefox's standard release requires Mozilla signing for permanent installations; this alpha XPI is unsigned and supports temporary development installation. The CRX is locally signed, not Chrome Web Store signed. See the [official Chrome distribution guidance](https://developer.chrome.com/docs/extensions/how-to/distribute) and [Mozilla add-on signing guidance](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/What_next).
+The Chrome ZIP is the recommended manual installation format. The Firefox XPI is digitally signed by Mozilla and supports permanent installation in standard Firefox. The CRX is locally signed, not Chrome Web Store signed. See the [official Chrome distribution guidance](https://developer.chrome.com/docs/extensions/how-to/distribute) and [Mozilla add-on signing guidance](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/What_next).
 
 ## Features
 
@@ -42,10 +42,10 @@ Built-in declarative network rules total **15,002** in this release. Cosmetic se
 
 ### Firefox
 
-1. Download the XPI and open `about:debugging#/runtime/this-firefox`.
-2. Select **Load Temporary Add-on**, then choose the XPI.
-3. Pin or open xoxo-oliva. Reload websites after changing protection settings.
-4. Temporary add-ons are removed when Firefox restarts. A permanently installable release requires Mozilla signing.
+1. Download the signed XPI and open `about:addons`.
+2. In the Extensions panel, click the gear icon and select **Install Add-on From File…**.
+3. Choose the XPI file and confirm the installation.
+4. Pin or open xoxo-oliva. The add-on remains installed when Firefox restarts. Reload websites after changing protection settings.
 
 ## Managing filter packs
 
@@ -91,7 +91,7 @@ The extension operates locally. It accesses HTTP(S) pages to apply its rules, op
 
 ## Build and contribute
 
-The source includes the filter converter, compressed upstream snapshots, browser-specific build script and translations. Generated rule files and the Firefox build are assembled locally; the downloadable packages already contain them. Python 3.9+ and Node.js 18+ are sufficient to build and run the core tests.
+The source includes the filter converter, compressed upstream snapshots, browser-specific build script and translations. Generated rule files and the Firefox build are assembled locally in the development build directory; the downloadable release packages already contain them. Python 3.9+ and Node.js 18+ are sufficient to build and run the core tests.
 
 ```sh
 python3 scripts/package.py
