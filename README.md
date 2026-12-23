@@ -12,7 +12,7 @@
 |---|---|---|
 | Chrome / Chromium | [Download ZIP](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Chrome_v0.3.5-alpha.zip) | Extract and load unpacked |
 | Chrome / Chromium (Linux or managed deployment) | [Download CRX](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Chrome_v0.3.5-alpha.crx) | Locally packed CRX; browser policy applies |
-| Firefox | [Download XPI](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi) | Install permanently from a signed XPI |
+| Firefox | [**Install in Firefox**](https://anyzunstudios.github.io/xoxo-oliva/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi) · [Download XPI](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi) | Direct installation in Firefox or manual installation from a signed XPI |
 
 [SHA-256 checksums](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/SHA256SUMS.txt) · [Installation guide](docs/INSTALLATION.md) · [Translation template](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/translations/template.json)
 
@@ -42,10 +42,11 @@ Built-in declarative network rules total **15,002** in this release. Cosmetic se
 
 ### Firefox
 
-1. Download the signed XPI and open `about:addons`.
-2. In the Extensions panel, click the gear icon and select **Install Add-on From File…**.
-3. Choose the XPI file and confirm the installation.
-4. Pin or open xoxo-oliva. The add-on remains installed when Firefox restarts. Reload websites after changing protection settings.
+1. Open this repository in desktop Firefox and click [**Install in Firefox**](https://anyzunstudios.github.io/xoxo-oliva/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi).
+2. Allow the installation request and confirm **Add** in the Firefox prompt.
+3. Pin or open xoxo-oliva. The add-on remains installed when Firefox restarts. Reload websites after changing protection settings.
+
+For manual installation, [download the signed XPI](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi), open `about:addons`, and choose **Install Add-on From File…** from the gear menu. See the [installation guide](docs/INSTALLATION.md) for details.
 
 ## Managing filter packs
 

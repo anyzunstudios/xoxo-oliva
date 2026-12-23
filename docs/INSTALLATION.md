@@ -13,7 +13,9 @@ The CRX supplied in `dist` is an alternative locally packed CRX, signed with a d
 
 ## Firefox installation
 
-Download the Mozilla-signed `.xpi` from the repository. Open `about:addons`, select **Extensions**, click the gear icon, choose **Install Add-on From File…**, and select the downloaded XPI. Confirm the installation. The signed release is installed permanently and remains available after browser restarts. Mozilla signature verification remains enabled. See [Mozilla installation instructions](https://support.mozilla.org/en-US/kb/find-and-install-add-ons-add-features-to-firefox).
+In desktop Firefox, click [**Install in Firefox**](https://anyzunstudios.github.io/xoxo-oliva/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi), allow the installation request, and confirm **Add**. The project’s GitHub Pages site serves the signed package with the `application/x-xpinstall` media type required for direct installation.
+
+For manual installation, [download the signed `.xpi`](https://raw.githubusercontent.com/anyzunstudios/xoxo-oliva/main/dist/xoxo-oliva_Firefox_v0.3.5-alpha.xpi), open `about:addons`, select **Extensions**, click the gear icon, choose **Install Add-on From File…**, and select the downloaded XPI. Confirm the installation. The signed release is installed permanently and remains available after browser restarts. Mozilla signature verification remains enabled. See [Mozilla’s self-distribution guide](https://extensionworkshop.com/documentation/publish/self-distribution/).
 
 Firefox's request-match debug events depend on the browser preference `extensions.dnr.feedback`. This is optional and intended for diagnostics; the network filter remains active without it. Chrome debug match reporting is available for unpacked extensions. Cosmetic and YouTube diagnostic counters use the extension's local events.
 
